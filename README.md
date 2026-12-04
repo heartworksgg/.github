@@ -23,4 +23,4 @@ Our first game is in the works: a dungeon-crawling farming game. Stay tuned.
 
 ### 🔗 Find us
 
-[Website]([YOUR WEBSITE LINK]) · [itch.io]([YOUR ITCH.IO LINK]) · [X / Twitter]([YOUR X LINK])
+*Coming soon*
