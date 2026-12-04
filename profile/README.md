@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Games made from the heart.</b></p>
+<p align="center"><b>Building Games with love.</b></p>
 
 ---
 
